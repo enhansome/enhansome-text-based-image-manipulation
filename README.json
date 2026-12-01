@@ -82,7 +82,7 @@
             "open_issues": 0,
             "owner": "IIGROUP",
             "repo": "MM-CelebA-HQ-Dataset",
-            "stars": 261,
+            "stars": 262,
             "topics": [
               "face-image-data",
               "multimodal-data",
@@ -209,7 +209,7 @@
             "open_issues": 79,
             "owner": "timothybrooks",
             "repo": "instruct-pix2pix",
-            "stars": 6885,
+            "stars": 6886,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:15.004Z"
@@ -403,7 +403,7 @@
             "open_issues": 21,
             "owner": "omerbt",
             "repo": "Text2LIVE",
-            "stars": 885,
+            "stars": 884,
             "topics": [
               "clip",
               "eccv2022",
@@ -1565,7 +1565,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:05:47.522Z",
+    "last_updated": "2026-12-01T07:41:53.588Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of text-based image manipulation methods.",
